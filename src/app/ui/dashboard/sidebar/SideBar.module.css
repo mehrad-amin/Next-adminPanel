@@ -1,0 +1,99 @@
+.container {
+  position: sticky;
+  top: 40px;
+  width: 290px;
+  background: var(--bgSoft);
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+/* حالت بسته */
+.closed {
+  width: 80px;
+}
+
+/* ===================== */
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.userImage {
+  border-radius: 50%;
+  object-fit: cover;
+}
+.userDetails {
+  display: flex;
+  flex-direction: column;
+  transition: opacity 0.2s ease;
+}
+
+.closed .userDetails {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.userName {
+  font-weight: 500;
+}
+
+.userTitle {
+  font-size: 12px;
+  color: var(--textSoft);
+}
+
+/* ===================== */
+
+.list {
+  list-style: none;
+}
+
+.cat {
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--textSoft);
+  margin: 15px 0;
+  transition: opacity 0.2s ease;
+}
+
+.closed .cat {
+  opacity: 0;
+}
+
+/* ===================== */
+
+.logout {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 5px 0;
+  padding: 20px;
+  width: 100%;
+  background: none;
+  color: var(--text);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.closed .logout span {
+  display: none;
+}
+
+.logout:hover {
+  background-color: #2e374a;
+}
+
+/* ===================== */
+
+.toggle {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 22px;
+  cursor: pointer;
+}
